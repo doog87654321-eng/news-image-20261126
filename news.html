@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>The World Today — Thursday, 26 November 2026</title>
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body {
+    width: 1024px; height: 1024px;
+    background: #0a0f24;
+    color: #f2ede0;
+    font-family: Arial, Helvetica, sans-serif;
+    overflow: hidden;
+  }
+  .page { width: 1024px; height: 1024px; padding: 30px 36px 24px; position: relative; }
+  .stars { position: absolute; inset: 0; pointer-events: none; }
+
+  /* Masthead */
+  .masthead { text-align: center; border-bottom: 3px solid #d8a94e; padding-bottom: 10px; }
+  .masthead h1 {
+    font-family: Georgia, 'Times New Roman', serif;
+    font-size: 68px; letter-spacing: 10px; line-height: 1;
+    color: #f2ede0; font-weight: 700;
+  }
+  .masthead h1 .gold { color: #d8a94e; }
+  .mastline {
+    display: flex; justify-content: space-between; margin-top: 8px;
+    font-size: 15px; letter-spacing: 3px; color: #c9c2ab; text-transform: uppercase;
+  }
+  .mastline b { color: #d8a94e; }
+
+  /* Headline story */
+  .lead { display: flex; gap: 24px; padding: 22px 0 20px; border-bottom: 2px solid #2a3358; }
+  .lead-text { width: 620px; flex: none; }
+  .kicker { font-size: 15px; letter-spacing: 4px; color: #d8a94e; text-transform: uppercase; font-weight: 700; }
+  .lead h2 {
+    font-family: Georgia, 'Times New Roman', serif;
+    font-size: 54px; line-height: 1.08; font-weight: 700; margin: 10px 0 12px;
+  }
+  .lead p { font-size: 20px; line-height: 1.5; color: #d9d4c2; }
+  .lead p b { color: #ffffff; }
+  .lead-art { width: 300px; flex: none; text-align: center; }
+  .lead-art .bignum {
+    font-family: Georgia, 'Times New Roman', serif;
+    font-size: 38px; color: #d8a94e; font-weight: 700; letter-spacing: 1px; margin-top: 6px;
+  }
+  .lead-art .cap { font-size: 13px; letter-spacing: 2px; color: #9aa3c4; text-transform: uppercase; margin-top: 2px; }
+
+  /* 2x2 grid */
+  .grid { display: grid; grid-template-columns: 1fr 1fr; gap: 0; padding: 4px 0 10px; border-bottom: 2px solid #2a3358; }
+  .cell { padding: 18px 16px 16px 0; display: flex; gap: 12px; }
+  .cell:nth-child(odd) { border-right: 1px solid #2a3358; padding-right: 16px; }
+  .cell:nth-child(even) { padding-left: 16px; }
+  .cell:nth-child(1), .cell:nth-child(2) { border-bottom: 1px solid #2a3358; }
+  .cell-body { flex: 1; }
+  .cell .kicker { font-size: 13px; letter-spacing: 3px; }
+  .cell h3 {
+    font-family: Georgia, 'Times New Roman', serif;
+    font-size: 24px; line-height: 1.18; font-weight: 700; margin: 6px 0 7px;
+  }
+  .cell p { font-size: 16px; line-height: 1.45; color: #cfc9b6; }
+  .cell p b { color: #ffffff; }
+  .icon { width: 62px; flex: none; margin-top: 4px; }
+
+  /* Also today */
+  .also { padding: 16px 0 14px; }
+  .also-label { font-size: 14px; letter-spacing: 4px; color: #d8a94e; font-weight: 700; text-transform: uppercase; margin-bottom: 8px; }
+  .also-row { display: flex; gap: 20px; }
+  .also-item { flex: 1; font-size: 16px; line-height: 1.45; color: #d9d4c2; border-left: 3px solid #d8a94e; padding-left: 10px; }
+  .also-item b { color: #ffffff; }
+
+  /* Footer */
+  .footer {
+    border-top: 1px solid #2a3358; padding-top: 8px;
+    font-size: 12px; letter-spacing: 1px; color: #8b93b3;
+    display: flex; justify-content: space-between;
+  }
+</style>
+</head>
+<body>
+<div class="page">
+  <svg class="stars" width="1024" height="1024" viewBox="0 0 1024 1024">
+    <g fill="#ffffff">
+      <circle cx="60" cy="150" r="1.4" opacity="0.7"/><circle cx="180" cy="90" r="1" opacity="0.5"/>
+      <circle cx="330" cy="140" r="1.2" opacity="0.6"/><circle cx="520" cy="70" r="1" opacity="0.5"/>
+      <circle cx="700" cy="130" r="1.4" opacity="0.7"/><circle cx="880" cy="90" r="1" opacity="0.5"/>
+      <circle cx="960" cy="200" r="1.2" opacity="0.6"/><circle cx="90" cy="330" r="1" opacity="0.4"/>
+      <circle cx="950" cy="420" r="1" opacity="0.4"/><circle cx="40" cy="620" r="1.2" opacity="0.5"/>
+      <circle cx="990" cy="700" r="1.2" opacity="0.5"/><circle cx="120" cy="900" r="1" opacity="0.4"/>
+      <circle cx="900" cy="940" r="1.2" opacity="0.5"/><circle cx="500" cy="990" r="1" opacity="0.4"/>
+    </g>
+  </svg>
+
+  <div class="masthead">
+    <h1>THE WORLD <span class="gold">TODAY</span></h1>
+    <div class="mastline">
+      <span><b>Thursday, 26 November 2026</b></span>
+      <span>Night Edition</span>
+      <span>One day &middot; One picture</span>
+    </div>
+  </div>
+
+  <div class="lead">
+    <div class="lead-text">
+      <div class="kicker">Space &mdash; Washington</div>
+      <h2>A million satellites for data centres in space</h2>
+      <p>The US regulator clears SpaceX&rsquo;s <b>StarMind</b> plan &mdash; one million
+      orbital computers beaming AI power back to Earth, the first station up by
+      <b>2033</b>. Astronomers warn the night sky will never look the same.</p>
+    </div>
+    <div class="lead-art">
+      <svg width="300" height="218" viewBox="0 0 300 218">
+        <defs>
+          <radialGradient id="earth" cx="38%" cy="34%" r="75%">
+            <stop offset="0%" stop-color="#7fb2e8"/>
+            <stop offset="55%" stop-color="#2f6fc4"/>
+            <stop offset="100%" stop-color="#123a75"/>
+          </radialGradient>
+        </defs>
+        <ellipse cx="150" cy="112" rx="138" ry="52" fill="none" stroke="#d8a94e" stroke-width="1.6" stroke-dasharray="7 6" opacity="0.85" transform="rotate(-14 150 112)"/>
+        <ellipse cx="150" cy="112" rx="104" ry="86" fill="none" stroke="#5b6a99" stroke-width="1.2" stroke-dasharray="4 6" opacity="0.7" transform="rotate(24 150 112)"/>
+        <circle cx="150" cy="112" r="62" fill="url(#earth)"/>
+        <path d="M108 96 Q128 78 152 92 Q138 108 118 112 Q104 106 108 96 Z" fill="#3f9e58" opacity="0.85"/>
+        <path d="M158 128 Q182 118 196 134 Q182 152 160 146 Q150 136 158 128 Z" fill="#3f9e58" opacity="0.85"/>
+        <path d="M128 150 Q146 144 156 154 Q142 164 128 158 Z" fill="#3f9e58" opacity="0.7"/>
+        <g fill="#d8a94e">
+          <rect x="262" y="52" width="16" height="10" rx="1.5"/>
+          <rect x="252" y="55" width="9" height="4" fill="#8fa8d8"/>
+          <rect x="279" y="55" width="9" height="4" fill="#8fa8d8"/>
+          <rect x="34" y="168" width="16" height="10" rx="1.5"/>
+          <rect x="24" y="171" width="9" height="4" fill="#8fa8d8"/>
+          <rect x="51" y="171" width="9" height="4" fill="#8fa8d8"/>
+        </g>
+        <g fill="#ffffff">
+          <rect x="228" y="148" width="12" height="8" rx="1"/>
+          <rect x="220" y="150" width="7" height="3.5" fill="#8fa8d8"/>
+          <rect x="241" y="150" width="7" height="3.5" fill="#8fa8d8"/>
+        </g>
+        <circle cx="150" cy="30" r="2.2" fill="#ffffff"/>
+        <circle cx="272" cy="120" r="2" fill="#ffffff"/>
+        <circle cx="52" cy="60" r="2" fill="#ffffff"/>
+      </svg>
+      <div class="bignum">1,000,000</div>
+      <div class="cap">satellites cleared &mdash; FCC</div>
+    </div>
+  </div>
+
+  <div class="grid">
+    <div class="cell">
+      <div class="cell-body">
+        <div class="kicker">War in Ukraine &mdash; Kyiv</div>
+        <h3>Missiles hit Kyiv mall as Ukraine claims five jets hit at Russian base</h3>
+        <p><b>Seven wounded</b> in overnight strikes; Kyiv says its new laser weapon
+        &ldquo;Blysk&rdquo; shot down a drone &mdash; a combat first.</p>
+      </div>
+      <svg class="icon" width="62" height="62" viewBox="0 0 62 62">
+        <circle cx="31" cy="31" r="29" fill="none" stroke="#d8a94e" stroke-width="1.5"/>
+        <path d="M31 8 L35 24 L52 24 L38 33 L43 50 L31 40 L19 50 L24 33 L10 24 L27 24 Z" fill="#e8b64c"/>
+        <circle cx="31" cy="28" r="4" fill="#0a0f24"/>
+      </svg>
+    </div>
+    <div class="cell">
+      <div class="cell-body">
+        <div class="kicker">Middle East &mdash; Kuwait</div>
+        <h3>Two Italians killed as &ldquo;Iranian drones&rdquo; are intercepted over Kuwait</h3>
+        <p>Tehran denies any role and offers a joint inquiry; <b>two more hurt</b>
+        by falling debris.</p>
+      </div>
+      <svg class="icon" width="62" height="62" viewBox="0 0 62 62">
+        <circle cx="31" cy="31" r="29" fill="none" stroke="#d8a94e" stroke-width="1.5"/>
+        <rect x="24" y="24" width="14" height="12" rx="2" fill="#e8b64c"/>
+        <circle cx="31" cy="30" r="3" fill="#0a0f24"/>
+        <line x1="18" y1="18" x2="24" y2="24" stroke="#e8b64c" stroke-width="2.5"/>
+        <line x1="44" y1="18" x2="38" y2="24" stroke="#e8b64c" stroke-width="2.5"/>
+        <line x1="18" y1="44" x2="24" y2="38" stroke="#e8b64c" stroke-width="2.5"/>
+        <line x1="44" y1="44" x2="38" y2="38" stroke="#e8b64c" stroke-width="2.5"/>
+        <circle cx="18" cy="18" r="3" fill="#e8b64c"/>
+        <circle cx="44" cy="18" r="3" fill="#e8b64c"/>
+        <circle cx="18" cy="44" r="3" fill="#e8b64c"/>
+        <circle cx="44" cy="44" r="3" fill="#e8b64c"/>
+      </svg>
+    </div>
+    <div class="cell">
+      <div class="cell-body">
+        <div class="kicker">Business &mdash; United States</div>
+        <h3>Musk to give every US child two SpaceX shares</h3>
+        <p>An <b>$18bn giveaway</b>: one share from the company, one from Musk
+        himself, for some 72 million children.</p>
+      </div>
+      <svg class="icon" width="62" height="62" viewBox="0 0 62 62">
+        <circle cx="31" cy="31" r="29" fill="none" stroke="#d8a94e" stroke-width="1.5"/>
+        <rect x="16" y="20" width="30" height="22" rx="2" fill="none" stroke="#e8b64c" stroke-width="2"/>
+        <path d="M31 25 L33.4 30.4 L39 31 L34.8 34.8 L36 40.4 L31 37.4 L26 40.4 L27.2 34.8 L23 31 L28.6 30.4 Z" fill="#e8b64c"/>
+      </svg>
+    </div>
+    <div class="cell">
+      <div class="cell-body">
+        <div class="kicker">Europe &mdash; Brussels</div>
+        <h3>Belgium&rsquo;s three-day strike ends as budget deal is struck</h3>
+        <p>Airports shut and trains halted; the coalition will cut the deficit by
+        <b>&euro;9.2bn by 2029</b>.</p>
+      </div>
+      <svg class="icon" width="62" height="62" viewBox="0 0 62 62">
+        <circle cx="31" cy="31" r="29" fill="none" stroke="#d8a94e" stroke-width="1.5"/>
+        <path d="M14 26 L40 20 L40 42 L14 36 Z" fill="#e8b64c"/>
+        <path d="M40 24 L50 20 L50 42 L40 38 Z" fill="none" stroke="#e8b64c" stroke-width="2"/>
+        <rect x="22" y="38" width="7" height="10" rx="1.5" fill="#e8b64c"/>
+        <line x1="46" y1="14" x2="52" y2="10" stroke="#e8b64c" stroke-width="2"/>
+        <line x1="48" y1="22" x2="55" y2="20" stroke="#e8b64c" stroke-width="2"/>
+      </svg>
+    </div>
+  </div>
+
+  <div class="also">
+    <div class="also-label">Also today</div>
+    <div class="also-row">
+      <div class="also-item"><b>CAIRO</b> &mdash; Fuel tanker fire on the Ring Road kills <b>31</b>; driver arrested.</div>
+      <div class="also-item"><b>GAZA</b> &mdash; <b>19 Palestinians</b> killed in 48 hours, health ministry says.</div>
+      <div class="also-item"><b>WASHINGTON</b> &mdash; Americans mark <b>Thanksgiving Day</b>.</div>
+    </div>
+  </div>
+
+  <div class="footer">
+    <span>Sources: AP &middot; Reuters &middot; Al Jazeera &middot; BBC &middot; Dawn &middot; Euronews</span>
+    <span>All pictures hand-drawn SVG &middot; No photographs</span>
+  </div>
+</div>
+</body>
+</html>
